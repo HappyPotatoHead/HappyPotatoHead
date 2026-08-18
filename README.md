@@ -11,8 +11,7 @@ class createCharacter{
   public:
     void about_me(){
         std::cout << "Computer Science Grad"
-                  << "Passionate about deep learning, machine learning, data science, data analysis, and developing impactful projects."
-                  << "No, not everything is about LLMs";
+                  << "Passionate about deep learning, machine learning, data science, data analysis, and developing impactful projects.";
     }
     void philosophy(){
       std::cout << "Knowledge is not a reservoir to be hoarded but a river to be shared"
