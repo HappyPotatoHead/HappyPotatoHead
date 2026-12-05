@@ -1,25 +1,15 @@
-<h1>
-  :wave: Welcome, I am <a href = "https://github.com/HairyPotato69">Jimmy</a>
-</h1>
+# :wave: Welcome!
 
-### A bit about me
-```c++
-class createCharacter{
-  private:
-    std::string name{ "HappyPotatoHead🥔" };
-    std::string hobbies{ "Reading" };
-  public:
-    void about_me(){
-        std::cout << "Computer Science Grad"
-                  << "Passionate about deep learning, machine learning, data science, data analysis, and developing impactful projects.";
-    }
-    void philosophy(){
-      std::cout << "Knowledge is not a reservoir to be hoarded but a river to be shared"
-    }
-}
-```
+Connect with me on [linkedin](https://www.linkedin.com/in/jimmy-ding/)
 
-[project garden](https://happypotatohead.github.io/projectgarden/)
+Check out my [project garden](https://happypotatohead.github.io/projectgarden/) (_pls!_)
 
-# Statistics
+## some of my work
+
+[Minecraft RAG](https://github.com/HappyPotatoHead/mcwiki) - There was an attempt at RAG
+[offline signature verification](https://github.com/HappyPotatoHead/signature-verification-sct-plus) - DL research, Deep metric learning, PyTorch
+[cross-dataset generalisation](https://jimmyding.dev/ai--and--deep-learning/cross-dataset-generalisation) - DL research, data augmentation, cross-dataset generalisation, PyTorch
+[mediadl](https://github.com/HappyPotatoHead/mediadl) - Streamline media archiving with [yt-dlp](https://github.com/yt-dlp/yt-dlp)
+
+## statistics (?)
 ![](https://komarev.com/ghpvc/?username=HappyPotatoHead&abbreviated=false&label=Profile+Views&style=flat&color=blue)
